@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ibmsexport.cpp">
+    <ClCompile Include="ibmsexport.c">
       <Filter>Pliki źródłowe</Filter>
     </ClCompile>
   </ItemGroup>
